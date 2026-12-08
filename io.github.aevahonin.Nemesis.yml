@@ -28,9 +28,9 @@ modules:
     sources:
       - type: archive
         only-arches: [x86_64]
-        url: https://github.com/aevahonin/Nemesis/releases/download/0.1.9/nemesis-0.1.9-linux-x86_64.tar.gz
-        sha256: f22805e037699883a71e02be181690cb5b7b374a9006e7bee1e7a20b71ef94e0
+        url: https://github.com/aevahonin/Nemesis/releases/download/0.1.10/nemesis-0.1.10-linux-x86_64.tar.gz
+        sha256: 84a4356ea2aa66fc64f34409920f385eebae20885c60e96ac7c6b64f76fea041
       - type: archive
         only-arches: [aarch64]
-        url: https://github.com/aevahonin/Nemesis/releases/download/0.1.9/nemesis-0.1.9-linux-aarch64.tar.gz
-        sha256: 8e58f8b56ca56ea6acbba3b1b631e1aa99b4d6600ccd3f2b6fff8301cd4e44c7
+        url: https://github.com/aevahonin/Nemesis/releases/download/0.1.10/nemesis-0.1.10-linux-aarch64.tar.gz
+        sha256: fd70ea4b6be2604fdda41dc48720a05b279b278822a66b2e4edbebc8516a14d3
